@@ -9,33 +9,33 @@
         "id": 804,
         "main": "Clouds",
         "description": "kapalı",
-        "icon": "04n"
+        "icon": "04d"
       }
     ],
     "base": "stations",
     "main": {
-      "temp": 9.15,
-      "feels_like": 4.74,
+      "temp": 7.52,
+      "feels_like": 2.48,
       "temp_min": 7.19,
-      "temp_max": 9.15,
-      "pressure": 1025,
-      "humidity": 81,
-      "sea_level": 1025,
-      "grnd_level": 1029
+      "temp_max": 7.52,
+      "pressure": 1026,
+      "humidity": 68,
+      "sea_level": 1026,
+      "grnd_level": 1030
     },
     "visibility": 10000,
     "wind": {
-      "speed": 11.69,
-      "deg": 44,
-      "gust": 16.26
+      "speed": 12.03,
+      "deg": 49,
+      "gust": 16.5
     },
     "clouds": {
-      "all": 100
+      "all": 95
     },
-    "dt": 1796003098,
+    "dt": 1796036017,
     "sys": {
-      "type": 2,
-      "id": 2108639,
+      "type": 1,
+      "id": 7018,
       "country": "TR",
       "sunrise": 1796015175,
       "sunset": 1796049424
@@ -52,45 +52,35 @@
     },
     "weather": [
       {
-        "id": 500,
-        "main": "Rain",
-        "description": "hafif yağmur",
-        "icon": "10n"
-      },
-      {
-        "id": 701,
-        "main": "Mist",
-        "description": "sisli",
-        "icon": "50n"
+        "id": 803,
+        "main": "Clouds",
+        "description": "parçalı bulutlu",
+        "icon": "04d"
       }
     ],
     "base": "stations",
     "main": {
-      "temp": 6.51,
-      "feels_like": 0.85,
+      "temp": 6.26,
+      "feels_like": 1.32,
       "temp_min": 6.04,
       "temp_max": 6.68,
-      "pressure": 1026,
-      "humidity": 97,
-      "sea_level": 1026,
-      "grnd_level": 1015
+      "pressure": 1027,
+      "humidity": 87,
+      "sea_level": 1027,
+      "grnd_level": 1016
     },
-    "visibility": 4200,
+    "visibility": 10000,
     "wind": {
-      "speed": 13.38,
-      "deg": 30,
-      "gust": 19.55
-    },
-    "rain": {
-      "1h": 0.27
+      "speed": 9.77,
+      "deg": 30
     },
     "clouds": {
       "all": 75
     },
-    "dt": 1796003098,
+    "dt": 1796035869,
     "sys": {
       "type": 2,
-      "id": 2108371,
+      "id": 2000954,
       "country": "TR",
       "sunrise": 1796015310,
       "sunset": 1796049430
@@ -107,33 +97,33 @@
     },
     "weather": [
       {
-        "id": 804,
+        "id": 803,
         "main": "Clouds",
-        "description": "kapalı",
-        "icon": "04n"
+        "description": "parçalı bulutlu",
+        "icon": "04d"
       }
     ],
     "base": "stations",
     "main": {
-      "temp": 5.56,
-      "feels_like": 3.79,
-      "temp_min": 4.58,
-      "temp_max": 5.67,
-      "pressure": 1020,
-      "humidity": 78,
-      "sea_level": 1020,
-      "grnd_level": 903
+      "temp": 5.17,
+      "feels_like": 5.17,
+      "temp_min": 4.51,
+      "temp_max": 5.69,
+      "pressure": 1021,
+      "humidity": 68,
+      "sea_level": 1021,
+      "grnd_level": 904
     },
     "visibility": 10000,
     "wind": {
-      "speed": 2.24,
-      "deg": 26,
+      "speed": 0.89,
+      "deg": 359,
       "gust": 2.68
     },
     "clouds": {
-      "all": 94
+      "all": 62
     },
-    "dt": 1796003098,
+    "dt": 1796035949,
     "sys": {
       "type": 2,
       "id": 267643,
@@ -156,30 +146,30 @@
         "id": 804,
         "main": "Clouds",
         "description": "kapalı",
-        "icon": "04n"
+        "icon": "04d"
       }
     ],
     "base": "stations",
     "main": {
-      "temp": 3.95,
-      "feels_like": -0.39,
-      "temp_min": 3.95,
-      "temp_max": 3.95,
-      "pressure": 1023,
-      "humidity": 81,
-      "sea_level": 1023,
-      "grnd_level": 1005
+      "temp": 7.77,
+      "feels_like": 4.15,
+      "temp_min": 7.77,
+      "temp_max": 7.77,
+      "pressure": 1024,
+      "humidity": 73,
+      "sea_level": 1024,
+      "grnd_level": 1006
     },
     "visibility": 10000,
     "wind": {
-      "speed": 5.9,
-      "deg": 52,
-      "gust": 14.43
+      "speed": 6.75,
+      "deg": 54,
+      "gust": 16.42
     },
     "clouds": {
-      "all": 100
+      "all": 93
     },
-    "dt": 1796003098,
+    "dt": 1796036017,
     "sys": {
       "country": "TR",
       "sunrise": 1796015139,
@@ -200,30 +190,30 @@
         "id": 804,
         "main": "Clouds",
         "description": "kapalı",
-        "icon": "04n"
+        "icon": "04d"
       }
     ],
     "base": "stations",
     "main": {
       "temp": 5.5,
-      "feels_like": 1.17,
+      "feels_like": 0.94,
       "temp_min": 5.5,
       "temp_max": 5.83,
-      "pressure": 1025,
-      "humidity": 93,
-      "sea_level": 1025,
-      "grnd_level": 997
+      "pressure": 1027,
+      "humidity": 83,
+      "sea_level": 1027,
+      "grnd_level": 998
     },
-    "visibility": 4351,
+    "visibility": 9377,
     "wind": {
-      "speed": 6.97,
-      "deg": 40,
-      "gust": 14.34
+      "speed": 7.62,
+      "deg": 48,
+      "gust": 15.75
     },
     "clouds": {
       "all": 100
     },
-    "dt": 1796003098,
+    "dt": 1796035840,
     "sys": {
       "type": 2,
       "id": 2001202,
