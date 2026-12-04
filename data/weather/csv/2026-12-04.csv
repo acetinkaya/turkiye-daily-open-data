@@ -1,6 +1,6 @@
 date,city,country,temperature,feels_like,humidity,pressure,weather,wind_speed
-2026-12-04,Yalova,TR,7.52,4.05,63,1030,kapalı,6.12
-2026-12-04,İstanbul,TR,6.31,2.69,69,1030,parçalı bulutlu,5.66
-2026-12-04,Ankara,TR,4.33,4.33,58,1024,açık,0.89
-2026-12-04,Bursa,TR,7.63,5.38,66,1029,kapalı,3.47
-2026-12-04,Kocaeli,TR,6.61,4,69,1030,kapalı,3.7
+2026-12-04,Yalova,TR,6.52,3.73,77,1029,kapalı,4
+2026-12-04,İstanbul,TR,5.2,1.77,93,1029,parçalı bulutlu,4.63
+2026-12-04,Ankara,TR,2.78,1.08,71,1024,parçalı bulutlu,1.75
+2026-12-04,Bursa,TR,3.37,2.17,85,1029,kapalı,1.44
+2026-12-04,Kocaeli,TR,3.83,1.68,95,1029,kapalı,2.32
