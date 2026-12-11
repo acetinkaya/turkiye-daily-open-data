@@ -1,0 +1,229 @@
+[
+  {
+    "coord": {
+      "lon": 29.2769,
+      "lat": 40.655
+    },
+    "weather": [
+      {
+        "id": 800,
+        "main": "Clear",
+        "description": "açık",
+        "icon": "01d"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": 12.48,
+      "feels_like": 11.66,
+      "temp_min": 10.52,
+      "temp_max": 12.48,
+      "pressure": 1012,
+      "humidity": 72,
+      "sea_level": 1012,
+      "grnd_level": 1016
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 2.46,
+      "deg": 288,
+      "gust": 3.08
+    },
+    "clouds": {
+      "all": 10
+    },
+    "dt": 1796987914,
+    "sys": {
+      "type": 2,
+      "id": 2108639,
+      "country": "TR",
+      "sunrise": 1796966190,
+      "sunset": 1796999747
+    },
+    "timezone": 10800,
+    "id": 738025,
+    "name": "Yalova",
+    "cod": 200
+  },
+  {
+    "coord": {
+      "lon": 28.9833,
+      "lat": 41.0351
+    },
+    "weather": [
+      {
+        "id": 803,
+        "main": "Clouds",
+        "description": "parçalı bulutlu",
+        "icon": "04d"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": 10.38,
+      "feels_like": 9.51,
+      "temp_min": 9.37,
+      "temp_max": 11.06,
+      "pressure": 1012,
+      "humidity": 78,
+      "sea_level": 1012,
+      "grnd_level": 1001
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 6.17,
+      "deg": 230
+    },
+    "clouds": {
+      "all": 75
+    },
+    "dt": 1796987737,
+    "sys": {
+      "type": 2,
+      "id": 2136162,
+      "country": "TR",
+      "sunrise": 1796966331,
+      "sunset": 1796999747
+    },
+    "timezone": 10800,
+    "id": 745042,
+    "name": "İstanbul",
+    "cod": 200
+  },
+  {
+    "coord": {
+      "lon": 32.8543,
+      "lat": 39.9199
+    },
+    "weather": [
+      {
+        "id": 804,
+        "main": "Clouds",
+        "description": "kapalı",
+        "icon": "04d"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": 2.84,
+      "feels_like": 0.18,
+      "temp_min": 1.51,
+      "temp_max": 2.89,
+      "pressure": 1012,
+      "humidity": 94,
+      "sea_level": 1012,
+      "grnd_level": 895
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 2.68,
+      "deg": 200,
+      "gust": 4.47
+    },
+    "clouds": {
+      "all": 100
+    },
+    "dt": 1796987869,
+    "sys": {
+      "type": 2,
+      "id": 267643,
+      "country": "TR",
+      "sunrise": 1796965198,
+      "sunset": 1796999022
+    },
+    "timezone": 10800,
+    "id": 323786,
+    "name": "Ankara",
+    "cod": 200
+  },
+  {
+    "coord": {
+      "lon": 29.0833,
+      "lat": 40.1667
+    },
+    "weather": [
+      {
+        "id": 802,
+        "main": "Clouds",
+        "description": "parçalı az bulutlu",
+        "icon": "03d"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": 5.07,
+      "feels_like": 5.07,
+      "temp_min": 5.07,
+      "temp_max": 5.07,
+      "pressure": 1012,
+      "humidity": 75,
+      "sea_level": 1012,
+      "grnd_level": 995
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 1.3,
+      "deg": 253,
+      "gust": 5.51
+    },
+    "clouds": {
+      "all": 49
+    },
+    "dt": 1796987914,
+    "sys": {
+      "country": "TR",
+      "sunrise": 1796966148,
+      "sunset": 1796999883
+    },
+    "timezone": 10800,
+    "id": 750268,
+    "name": "Bursa",
+    "cod": 200
+  },
+  {
+    "coord": {
+      "lon": 29.9167,
+      "lat": 40.9167
+    },
+    "weather": [
+      {
+        "id": 802,
+        "main": "Clouds",
+        "description": "parçalı az bulutlu",
+        "icon": "03d"
+      }
+    ],
+    "base": "stations",
+    "main": {
+      "temp": 7.72,
+      "feels_like": 4.85,
+      "temp_min": 7.72,
+      "temp_max": 7.83,
+      "pressure": 1013,
+      "humidity": 78,
+      "sea_level": 1013,
+      "grnd_level": 984
+    },
+    "visibility": 10000,
+    "wind": {
+      "speed": 4.74,
+      "deg": 243,
+      "gust": 10.4
+    },
+    "clouds": {
+      "all": 50
+    },
+    "dt": 1796987914,
+    "sys": {
+      "type": 2,
+      "id": 2001202,
+      "country": "TR",
+      "sunrise": 1796966085,
+      "sunset": 1796999545
+    },
+    "timezone": 10800,
+    "id": 742865,
+    "name": "Kocaeli",
+    "cod": 200
+  }
+]
