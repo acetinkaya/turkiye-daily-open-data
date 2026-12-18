@@ -6,36 +6,36 @@
     },
     "weather": [
       {
-        "id": 800,
-        "main": "Clear",
-        "description": "açık",
-        "icon": "01d"
+        "id": 803,
+        "main": "Clouds",
+        "description": "parçalı bulutlu",
+        "icon": "04d"
       }
     ],
     "base": "stations",
     "main": {
-      "temp": 9.15,
-      "feels_like": 6.98,
-      "temp_min": 8.3,
-      "temp_max": 9.15,
-      "pressure": 1027,
-      "humidity": 67,
-      "sea_level": 1027,
-      "grnd_level": 1031
+      "temp": 11.52,
+      "feels_like": 10.32,
+      "temp_min": 11.52,
+      "temp_max": 13.3,
+      "pressure": 1025,
+      "humidity": 61,
+      "sea_level": 1025,
+      "grnd_level": 1030
     },
     "visibility": 10000,
     "wind": {
-      "speed": 3.96,
-      "deg": 111,
-      "gust": 5.84
+      "speed": 1.55,
+      "deg": 139,
+      "gust": 2.5
     },
     "clouds": {
-      "all": 0
+      "all": 64
     },
-    "dt": 1797579406,
+    "dt": 1797604538,
     "sys": {
-      "type": 2,
-      "id": 2108639,
+      "type": 1,
+      "id": 7018,
       "country": "TR",
       "sunrise": 1797571288,
       "sunset": 1797604639
@@ -60,24 +60,24 @@
     ],
     "base": "stations",
     "main": {
-      "temp": 8.13,
-      "feels_like": 6.56,
-      "temp_min": 7.71,
-      "temp_max": 8.68,
-      "pressure": 1027,
-      "humidity": 74,
-      "sea_level": 1027,
-      "grnd_level": 1015
+      "temp": 11.16,
+      "feels_like": 9.9,
+      "temp_min": 9.68,
+      "temp_max": 11.35,
+      "pressure": 1025,
+      "humidity": 60,
+      "sea_level": 1025,
+      "grnd_level": 1014
     },
     "visibility": 10000,
     "wind": {
-      "speed": 2.57,
-      "deg": 110
+      "speed": 0.51,
+      "deg": 0
     },
     "clouds": {
       "all": 0
     },
-    "dt": 1797579110,
+    "dt": 1797604427,
     "sys": {
       "type": 2,
       "id": 2136162,
@@ -100,33 +100,33 @@
         "id": 800,
         "main": "Clear",
         "description": "açık",
-        "icon": "01d"
+        "icon": "01n"
       }
     ],
     "base": "stations",
     "main": {
-      "temp": 0.11,
-      "feels_like": 0.11,
-      "temp_min": -4.49,
-      "temp_max": 0.11,
-      "pressure": 1032,
-      "humidity": 80,
-      "sea_level": 1032,
+      "temp": 1.25,
+      "feels_like": 1.25,
+      "temp_min": 1.25,
+      "temp_max": 2.51,
+      "pressure": 1031,
+      "humidity": 69,
+      "sea_level": 1031,
       "grnd_level": 911
     },
     "visibility": 10000,
     "wind": {
-      "speed": 0.71,
-      "deg": 230,
-      "gust": 3.58
+      "speed": 0.42,
+      "deg": 346,
+      "gust": 1.06
     },
     "clouds": {
       "all": 0
     },
-    "dt": 1797579221,
+    "dt": 1797604538,
     "sys": {
       "type": 2,
-      "id": 267643,
+      "id": 2108472,
       "country": "TR",
       "sunrise": 1797570292,
       "sunset": 1797603917
@@ -143,33 +143,33 @@
     },
     "weather": [
       {
-        "id": 800,
-        "main": "Clear",
-        "description": "açık",
-        "icon": "01d"
+        "id": 804,
+        "main": "Clouds",
+        "description": "kapalı",
+        "icon": "04d"
       }
     ],
     "base": "stations",
     "main": {
-      "temp": 1.46,
-      "feels_like": 1.46,
-      "temp_min": 1.46,
-      "temp_max": 1.46,
-      "pressure": 1027,
-      "humidity": 68,
-      "sea_level": 1027,
-      "grnd_level": 1009
+      "temp": 6.57,
+      "feels_like": 6.57,
+      "temp_min": 6.57,
+      "temp_max": 6.57,
+      "pressure": 1025,
+      "humidity": 63,
+      "sea_level": 1025,
+      "grnd_level": 1008
     },
     "visibility": 10000,
     "wind": {
-      "speed": 0.21,
-      "deg": 319,
-      "gust": 2.22
+      "speed": 0.31,
+      "deg": 130,
+      "gust": 1.4
     },
     "clouds": {
-      "all": 0
+      "all": 91
     },
-    "dt": 1797579406,
+    "dt": 1797604538,
     "sys": {
       "country": "TR",
       "sunrise": 1797571243,
@@ -190,33 +190,33 @@
         "id": 800,
         "main": "Clear",
         "description": "açık",
-        "icon": "01d"
+        "icon": "01n"
       }
     ],
     "base": "stations",
     "main": {
-      "temp": 0.83,
-      "feels_like": 0.83,
-      "temp_min": 0.83,
-      "temp_max": 0.83,
-      "pressure": 1027,
-      "humidity": 69,
-      "sea_level": 1027,
-      "grnd_level": 998
+      "temp": 6.61,
+      "feels_like": 6.61,
+      "temp_min": 6.61,
+      "temp_max": 6.83,
+      "pressure": 1025,
+      "humidity": 71,
+      "sea_level": 1025,
+      "grnd_level": 997
     },
     "visibility": 10000,
     "wind": {
-      "speed": 1.11,
-      "deg": 150,
-      "gust": 3.12
+      "speed": 1.13,
+      "deg": 196,
+      "gust": 2.5
     },
     "clouds": {
-      "all": 0
+      "all": 3
     },
-    "dt": 1797579406,
+    "dt": 1797604538,
     "sys": {
-      "type": 1,
-      "id": 6981,
+      "type": 2,
+      "id": 2001202,
       "country": "TR",
       "sunrise": 1797571183,
       "sunset": 1797604436
