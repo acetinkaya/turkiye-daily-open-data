@@ -6,39 +6,39 @@
     },
     "weather": [
       {
-        "id": 802,
+        "id": 803,
         "main": "Clouds",
-        "description": "parçalı az bulutlu",
-        "icon": "03n"
+        "description": "parçalı bulutlu",
+        "icon": "04n"
       }
     ],
     "base": "stations",
     "main": {
-      "temp": 15.52,
-      "feels_like": 14.85,
-      "temp_min": 15.52,
-      "temp_max": 15.52,
-      "pressure": 1016,
-      "humidity": 66,
-      "sea_level": 1016,
-      "grnd_level": 1020
+      "temp": 14.52,
+      "feels_like": 13.91,
+      "temp_min": 14.52,
+      "temp_max": 14.52,
+      "pressure": 1018,
+      "humidity": 72,
+      "sea_level": 1018,
+      "grnd_level": 1022
     },
     "visibility": 10000,
     "wind": {
-      "speed": 5.76,
-      "deg": 150,
-      "gust": 7.02
+      "speed": 3.91,
+      "deg": 146,
+      "gust": 5.07
     },
     "clouds": {
-      "all": 45
+      "all": 67
     },
-    "dt": 1797956683,
+    "dt": 1797976004,
     "sys": {
       "type": 1,
       "id": 7018,
       "country": "TR",
-      "sunrise": 1797917018,
-      "sunset": 1797950339
+      "sunrise": 1798003445,
+      "sunset": 1798036769
     },
     "timezone": 10800,
     "id": 738025,
@@ -52,41 +52,38 @@
     },
     "weather": [
       {
-        "id": 520,
-        "main": "Rain",
-        "description": "kısa süreli hafif yoğunluklu yağmur",
-        "icon": "09n"
+        "id": 803,
+        "main": "Clouds",
+        "description": "parçalı bulutlu",
+        "icon": "04n"
       }
     ],
     "base": "stations",
     "main": {
-      "temp": 13.45,
-      "feels_like": 12.7,
-      "temp_min": 13.26,
-      "temp_max": 13.68,
-      "pressure": 1016,
-      "humidity": 71,
-      "sea_level": 1016,
-      "grnd_level": 1005
+      "temp": 12.7,
+      "feels_like": 12.14,
+      "temp_min": 12.15,
+      "temp_max": 12.9,
+      "pressure": 1018,
+      "humidity": 81,
+      "sea_level": 1018,
+      "grnd_level": 1007
     },
     "visibility": 10000,
     "wind": {
-      "speed": 3.6,
-      "deg": 150
-    },
-    "rain": {
-      "1h": 0.16
+      "speed": 1.54,
+      "deg": 100
     },
     "clouds": {
       "all": 75
     },
-    "dt": 1797956550,
+    "dt": 1797975864,
     "sys": {
       "type": 2,
       "id": 2092591,
       "country": "TR",
-      "sunrise": 1797917160,
-      "sunset": 1797950337
+      "sunrise": 1798003588,
+      "sunset": 1798036768
     },
     "timezone": 10800,
     "id": 745042,
@@ -108,31 +105,31 @@
     ],
     "base": "stations",
     "main": {
-      "temp": 5.5,
-      "feels_like": 5.5,
-      "temp_min": 2.51,
-      "temp_max": 5.67,
-      "pressure": 1022,
-      "humidity": 82,
-      "sea_level": 1022,
-      "grnd_level": 906
+      "temp": 1.25,
+      "feels_like": 1.25,
+      "temp_min": 1.25,
+      "temp_max": 1.25,
+      "pressure": 1024,
+      "humidity": 84,
+      "sea_level": 1024,
+      "grnd_level": 907
     },
     "visibility": 10000,
     "wind": {
-      "speed": 0.78,
-      "deg": 70,
-      "gust": 1.61
+      "speed": 1.21,
+      "deg": 57,
+      "gust": 2.3
     },
     "clouds": {
       "all": 0
     },
-    "dt": 1797956412,
+    "dt": 1797975797,
     "sys": {
       "type": 2,
-      "id": 267643,
+      "id": 2108472,
       "country": "TR",
-      "sunrise": 1797916022,
-      "sunset": 1797949617
+      "sunrise": 1798002449,
+      "sunset": 1798036047
     },
     "timezone": 10800,
     "id": 323786,
@@ -146,37 +143,37 @@
     },
     "weather": [
       {
-        "id": 804,
+        "id": 802,
         "main": "Clouds",
-        "description": "kapalı",
-        "icon": "04n"
+        "description": "parçalı az bulutlu",
+        "icon": "03n"
       }
     ],
     "base": "stations",
     "main": {
-      "temp": 9.83,
-      "feels_like": 9.51,
-      "temp_min": 9.83,
-      "temp_max": 9.83,
-      "pressure": 1016,
-      "humidity": 70,
-      "sea_level": 1016,
-      "grnd_level": 999
+      "temp": 2.68,
+      "feels_like": 2.68,
+      "temp_min": 2.68,
+      "temp_max": 2.68,
+      "pressure": 1018,
+      "humidity": 78,
+      "sea_level": 1018,
+      "grnd_level": 1001
     },
     "visibility": 10000,
     "wind": {
-      "speed": 1.45,
-      "deg": 125,
-      "gust": 5.08
+      "speed": 0.69,
+      "deg": 124,
+      "gust": 2.95
     },
     "clouds": {
-      "all": 93
+      "all": 31
     },
-    "dt": 1797956684,
+    "dt": 1797975722,
     "sys": {
       "country": "TR",
-      "sunrise": 1797916973,
-      "sunset": 1797950477
+      "sunrise": 1798003400,
+      "sunset": 1798036907
     },
     "timezone": 10800,
     "id": 750268,
@@ -190,39 +187,39 @@
     },
     "weather": [
       {
-        "id": 804,
-        "main": "Clouds",
-        "description": "kapalı",
-        "icon": "04n"
+        "id": 800,
+        "main": "Clear",
+        "description": "açık",
+        "icon": "01n"
       }
     ],
     "base": "stations",
     "main": {
-      "temp": 12.83,
-      "feels_like": 11.89,
-      "temp_min": 12.83,
-      "temp_max": 12.83,
-      "pressure": 1016,
-      "humidity": 66,
-      "sea_level": 1016,
-      "grnd_level": 989
+      "temp": 10.5,
+      "feels_like": 9.43,
+      "temp_min": 10.5,
+      "temp_max": 10.83,
+      "pressure": 1018,
+      "humidity": 70,
+      "sea_level": 1018,
+      "grnd_level": 991
     },
     "visibility": 10000,
     "wind": {
-      "speed": 4.21,
-      "deg": 167,
-      "gust": 8.1
+      "speed": 1.93,
+      "deg": 163,
+      "gust": 3.99
     },
     "clouds": {
-      "all": 86
+      "all": 1
     },
-    "dt": 1797956684,
+    "dt": 1797975931,
     "sys": {
-      "type": 1,
-      "id": 6981,
+      "type": 2,
+      "id": 2001202,
       "country": "TR",
-      "sunrise": 1797916913,
-      "sunset": 1797950136
+      "sunrise": 1798003341,
+      "sunset": 1798036566
     },
     "timezone": 10800,
     "id": 742865,
