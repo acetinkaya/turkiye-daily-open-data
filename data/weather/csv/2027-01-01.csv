@@ -1,6 +1,6 @@
 date,city,country,temperature,feels_like,humidity,pressure,weather,wind_speed
-2027-01-01,Yalova,TR,7.52,5.27,86,1019,parçalı bulutlu,3.42
-2027-01-01,İstanbul,TR,9.67,7.32,76,1019,açık,4.63
-2027-01-01,Ankara,TR,-0.44,-0.44,82,1024,açık,0.89
-2027-01-01,Bursa,TR,-1.39,-1.39,83,1020,kapalı,0.69
-2027-01-01,Kocaeli,TR,-2.17,-4.41,84,1019,parçalı bulutlu,1.61
+2027-01-01,Yalova,TR,13.52,12.6,64,1018,parçalı az bulutlu,3.94
+2027-01-01,İstanbul,TR,11.64,10.43,60,1019,açık,6.17
+2027-01-01,Ankara,TR,3.57,3.57,72,1023,parçalı bulutlu,0.45
+2027-01-01,Bursa,TR,3.86,3.86,66,1018,parçalı bulutlu,1.04
+2027-01-01,Kocaeli,TR,10.5,9.07,56,1018,parçalı az bulutlu,2.52
